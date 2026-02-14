@@ -1,0 +1,222 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kiara — Handcrafted Luxury Handbags</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --ivory: #FAF7F3;
+      --champagne: #C7A66B;
+      --nude: #E6DCD0;
+      --sand: #D9CFC6;
+      --charcoal: #191919;
+      --max-width: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:var(--charcoal); background:var(--ivory); margin:0}
+    .container{max-width:var(--max-width); margin:0 auto; padding:32px}
+
+    /* Header */
+    header{display:flex; align-items:center; justify-content:space-between; padding:18px 0}
+    .brand{font-family:'Playfair Display', serif; font-size:22px; letter-spacing:1px}
+    nav a{margin-left:20px; text-decoration:none; color:var(--charcoal); font-weight:500}
+
+    /* Hero */
+    .hero{display:grid; grid-template-columns: 1fr 480px; gap:40px; align-items:center; padding:60px 0}
+    .hero-left h1{font-family:'Playfair Display', serif; font-size:48px; margin:0 0 18px; line-height:1.02}
+    .hero-left p{margin:0 0 22px; color:#444}
+    .cta{display:inline-block; background:linear-gradient(90deg,var(--champagne), #B88D3F); color:white; padding:14px 22px; border-radius:8px; text-decoration:none; font-weight:600}
+    .subtle{color:#6b6b6b; font-size:14px}
+
+    .hero-right{position:relative}
+    .hero-img{width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(25,25,25,0.08); overflow:hidden}
+    .hero-img img{display:block; width:100%; height:100%; object-fit:cover}
+
+    /* Sections */
+    .section{padding:48px 0; border-top:1px solid rgba(0,0,0,0.03)}
+    .section h2{font-family:'Playfair Display', serif; font-size:28px; margin-bottom:12px}
+    .row{display:flex; gap:24px; align-items:center}
+    .features{display:flex; gap:20px}
+    .feature{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4)); padding:20px; border-radius:10px; flex:1; box-shadow:0 6px 18px rgba(25,25,25,0.04)}
+    .feature h4{margin:0 0 8px}
+    .feature p{margin:0; color:#555}
+
+    /* Product grid */
+    .products{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .card{background:white; border-radius:10px; overflow:hidden; box-shadow:0 8px 30px rgba(25,25,25,0.06);}
+    .card img{width:100%; height:260px; object-fit:cover}
+    .card .meta{padding:14px}
+    .card .meta h3{margin:0 0 6px; font-size:16px}
+    .card .meta p{margin:0; color:#666; font-size:14px}
+
+    /* Testimonial */
+    .testimonial{display:flex; gap:20px; align-items:center}
+    .avatar{width:72px; height:72px; border-radius:50%; background:var(--nude); display:flex; align-items:center; justify-content:center; font-weight:600}
+
+    /* Footer */
+    footer{padding:40px 0; color:#666; font-size:14px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .products{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      .products{grid-template-columns:1fr}
+      header{padding:12px 0}
+      .hero-left h1{font-size:34px}
+    }
+
+    /* Utility */
+    .muted{color:#777}
+    .center{text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Kiara</div>
+      <nav>
+        <a href="#collection">Collection</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Kiara — Where Luxury Is<br/> Handcrafted</h1>
+        <p class="subtle">Exquisitely handmade handbags designed for women who carry elegance everywhere they go.</p>
+        <a href="#collection" class="cta">Explore the Collection</a>
+        <p style="margin-top:16px;" class="muted">Limited editions • Ethically sourced materials • Worldwide shipping</p>
+      </div>
+      <div class="hero-right">
+        <div class="hero-img">
+          <!-- Replace with your hero image. Suggested file: assets/hero.jpg -->
+          <img src="hero.png" alt="Kiara luxury handbag on marble background"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND STORY -->
+    <section id="story" class="section">
+      <div class="row">
+        <div style="flex:1">
+          <h2>Handmade. Thoughtfully Designed. Exceptionally Luxurious.</h2>
+          <p class="muted">At Kiara, every handbag is crafted by skilled artisans using premium materials and timeless design principles. From selecting the finest leather and hardware to the final handcrafted stitch, each piece reflects patience, precision, and passion—because true luxury is never rushed.</p>
+        </div>
+        <div style="width:320px">
+          <img src="craft.png" alt="Artisan stitching a handbag" style="width:100%; border-radius:10px; box-shadow:0 10px 30px rgba(25,25,25,0.06)"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY KIARA -->
+    <section class="section">
+      <h2>Why Women Choose Kiara</h2>
+      <div class="features" style="margin-top:18px">
+        <div class="feature">
+          <h4>Handcrafted Excellence</h4>
+          <p>Every bag is individually handmade and inspected to meet Kiara’s exacting standards.</p>
+        </div>
+        <div class="feature">
+          <h4>Premium Materials</h4>
+          <p>We source long-lasting leathers and luxe hardware that age beautifully.</p>
+        </div>
+        <div class="feature">
+          <h4>Limited Editions</h4>
+          <p>Small-batch releases ensure exclusivity and timeless style.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="collection" class="section">
+      <h2 class="center">Signature Collection</h2>
+      <p class="center muted">A curated selection of our most-loved silhouettes.</p>
+
+      <div class="products" style="margin-top:22px">
+        <div class="card">
+          <img src="bag1.png" alt="Kiara Signature Tote"/>
+          <div class="meta">
+            <h3>Signature Tote — Noir</h3>
+            <p class="muted">Hand-stitched leather tote with gold hardware — ₹29,000</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="bag2.png" alt="Kiara Evening Clutch"/>
+          <div class="meta">
+            <h3>Evening Clutch — Champagne</h3>
+            <p class="muted">Compact silhouette, silk lining — ₹18,500</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="bag3.png" alt="Kiara Everyday Crossbody"/>
+          <div class="meta">
+            <h3>Everyday Crossbody — Tan</h3>
+            <p class="muted">Versatile crossbody with adjustable strap — ₹15,500</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:22px">
+        <a href="#" class="cta">View Full Collection</a>
+      </div>
+    </section>
+
+    <!-- LIFESTYLE / TESTIMONIAL -->
+    <section class="section">
+      <div class="row">
+        <div style="flex:1">
+          <h2>Carry Confidence. Carry Kiara.</h2>
+          <p class="muted">Whether it’s a formal evening or a casual day out, Kiara handbags elevate your presence without saying a word.</p>
+          <div style="margin-top:18px" class="testimonial">
+            <div class="avatar">A</div>
+            <div>
+              <strong>Amrita K.</strong>
+              <p class="muted">“Kiara’s craftsmanship is stunning — every detail feels premium. I get compliments every time I wear it.”</p>
+            </div>
+          </div>
+        </div>
+        <div style="width:360px">
+          <img src="lifestyle.png" alt="Woman carrying Kiara handbag" style="width:100%; border-radius:10px; box-shadow:0 10px 30px rgba(25,25,25,0.06)"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section center">
+      <h2 style="margin-bottom:8px;">Indulge in Timeless Luxury</h2>
+      <p class="muted">Discover handbags that are handcrafted to complement your style and elevate your everyday look.</p>
+      <div style="margin-top:16px">
+        <a href="#collection" class="cta">Shop Kiara</a>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+        <div>
+          <strong>Kiara</strong>
+          <div class="muted">Handmade luxury handbags</div>
+        </div>
+        <div class="muted">© <span id="year"></span> Kiara. All rights reserved.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+    INSTRUCTIONS:
+    - Replace all images in the `assets/` folder with your product photos (hero.jpg, craft.jpg, bag1.jpg, bag2.jpg, bag3.jpg, lifestyle.jpg).
+    - Fonts: Playfair Display for headings, Montserrat for body (Google Fonts linked in head).
+    - Color tweaks: change CSS variables at the top to match exact brand colors.
+    - If you want me to generate hero/product/lifestyle images, reply: "Generate images — modern luxury" or "Generate images — classic royal" and specify handbag colors.
+  -->
+</body>
+</html>
